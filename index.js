@@ -7,7 +7,6 @@ import todoRoutes from './routes/todoRoutes.js';
 import subTodoRoutes from './routes/subTodoRoutes.js';
 import employeeRoutes from './routes/employeeRoutes.js';
 import analyticsRoutes from './routes/analyticsRoutes.js';
-import stateRoutes from './routes/stateRoutes.js';
 dotenv.config();
 
 connectDB();
@@ -26,7 +25,6 @@ app.use('/api/todos', todoRoutes);
 app.use('/api/subtodos', subTodoRoutes);
 app.use('/api/employees', employeeRoutes);
 app.use('/api/analytics', analyticsRoutes);
-app.use('/api/states', stateRoutes);
 
 import { notFound, errorHandler } from './middlewares/errorMiddleware.js';
 

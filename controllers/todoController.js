@@ -38,7 +38,6 @@ const createTodo = async (req, res) => {
       .populate('assignedTo', 'fullName avatar')
       .populate('createdBy', 'fullName avatar')
       .populate('tagIds')
-      .populate('state')
       .populate({
         path: 'subTodos',
         options: { sort: { order: 1 } },
@@ -63,7 +62,6 @@ const getTodos = async (req, res) => {
       .populate('assignedTo', 'fullName avatar')
       .populate('createdBy', 'fullName avatar')
       .populate('tagIds')
-      .populate('state')
       .populate({
         path: 'subTodos',
         options: { sort: { order: 1 } },
@@ -94,7 +92,6 @@ const updateTodo = async (req, res) => {
         .populate('assignedTo', 'fullName avatar')
         .populate('createdBy', 'fullName avatar')
         .populate('tagIds')
-        .populate('state')
         .populate({
           path: 'subTodos',
           options: { sort: { order: 1 } },

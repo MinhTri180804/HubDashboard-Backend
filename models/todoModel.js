@@ -16,9 +16,7 @@ const todoSchema = mongoose.Schema(
       set: (v) => (v ? new Date(v) : undefined),
     },
     state: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: 'State',
-      required: true,
+      type: String,
     },
     tagIds: [
       {
