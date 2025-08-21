@@ -1,0 +1,237 @@
+[
+  {
+    "name": "Thiết kế giao diện trang chủ website",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": 1754413200000,
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "doneAt": 1754325000000,
+    "inProgressAt": 1754125200000,
+    "order": 1,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": 1754035200000,
+    "updatedAt": 1754325000000
+  },
+  {
+    "name": "Phát triển API đăng nhập người dùng",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": 1754848800000,
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "inProgressAt": 1754474400000,
+    "order": 2,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": 1754229600000,
+    "updatedAt": 1754474400000
+  },
+  {
+    "name": "Viết tài liệu hướng dẫn sử dụng hệ thống",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": 1755277200000,
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      }
+    ],
+    "order": 3,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": 1754391600000,
+    "updatedAt": 1754391600000
+  },
+  {
+    "name": "Test chức năng thanh toán online",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": 1755014400000,
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "inProgressAt": 1754658000000,
+    "order": 4,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": 1754559000000,
+    "updatedAt": 1754658000000
+  },
+  {
+    "name": "Backup dữ liệu hệ thống hàng tuần",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": 1754697540000,
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "doneAt": 1754691300000,
+    "inProgressAt": 1754683200000,
+    "order": 5,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": 1754643600000,
+    "updatedAt": 1754691300000
+  },
+  {
+    "name": "Tối ưu hóa performance database",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": 1755709200000,
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 6,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": 1754812800000,
+    "updatedAt": 1754812800000
+  },
+  {
+    "name": "Họp review sprint planning Q3",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": 1755165600000,
+    "state": "cancelled",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 7,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": 1755010800000,
+    "updatedAt": 1755100800000
+  },
+  {
+    "name": "Cập nhật version framework mới nhất",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": 1755363600000,
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "inProgressAt": 1755162000000,
+    "order": 8,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": 1755093600000,
+    "updatedAt": 1755162000000
+  },
+  {
+    "name": "Kiểm tra bảo mật ứng dụng web",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": 1755540000000,
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "order": 9,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": 1755252000000,
+    "updatedAt": 1755252000000
+  },
+  {
+    "name": "Triển khai tính năng chat realtime",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": 1755882000000,
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "doneAt": 1755445500000,
+    "inProgressAt": 1755244800000,
+    "order": 10,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": 1755187200000,
+    "updatedAt": 1755445500000
+  }
+]

@@ -1,0 +1,523 @@
+[
+  {
+    "_id": {
+      "$oid": "68a1e32cfcbc132e71770f80"
+    },
+    "name": "Payment Feature",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-16T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T14:11:56.382Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-18T15:34:29.525Z"
+    },
+    "__v": 0,
+    "doneAt": {
+      "$date": "2025-08-18T15:34:29.524Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a1e68efcbc132e71770ff1"
+    },
+    "name": "Refactor feature checkout cart",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-18T17:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T14:26:22.530Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T01:31:10.841Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-19T01:31:10.838Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a1f1b6fcbc132e7177120e"
+    },
+    "name": "Cart checkout page",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-18T17:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T15:13:58.482Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T01:31:12.282Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a1f24dfcbc132e71771254"
+    },
+    "name": "Fix main layout customer site",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-16T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T15:16:29.910Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-18T15:34:29.091Z"
+    },
+    "__v": 0,
+    "doneAt": {
+      "$date": "2025-08-18T15:34:29.088Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a29021fcbc132e7177139d"
+    },
+    "name": "UI Product details page",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-17T17:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-18T02:29:53.077Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T01:31:14.319Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-19T01:31:14.318Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c365"
+    },
+    "name": "Thiết kế giao diện trang chủ website",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-05T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "doneAt": {
+      "$date": "2025-08-04T16:30:00.000Z"
+    },
+    "inProgressAt": {
+      "$date": "2025-08-02T09:00:00.000Z"
+    },
+    "order": 1,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-01T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T16:30:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c366"
+    },
+    "name": "Phát triển API đăng nhập người dùng",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-10T18:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "inProgressAt": {
+      "$date": "2025-08-06T10:00:00.000Z"
+    },
+    "order": 2,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-03T14:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T10:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c367"
+    },
+    "name": "Viết tài liệu hướng dẫn sử dụng hệ thống",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-15T17:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      }
+    ],
+    "order": 3,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-05T11:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T11:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c368"
+    },
+    "name": "Test chức năng thanh toán online",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-12T16:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "inProgressAt": {
+      "$date": "2025-08-08T13:00:00.000Z"
+    },
+    "order": 4,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T09:30:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T13:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c369"
+    },
+    "name": "Backup dữ liệu hệ thống hàng tuần",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-08T23:59:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "doneAt": {
+      "$date": "2025-08-08T22:15:00.000Z"
+    },
+    "inProgressAt": {
+      "$date": "2025-08-08T20:00:00.000Z"
+    },
+    "order": 5,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T09:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T22:15:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36a"
+    },
+    "name": "Tối ưu hóa performance database",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-20T17:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 6,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-10T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-10T08:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36b"
+    },
+    "name": "Họp review sprint planning Q3",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-14T10:00:00.000Z"
+    },
+    "state": "cancelled",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 7,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-12T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-13T16:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36c"
+    },
+    "name": "Cập nhật version framework mới nhất",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-16T17:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "inProgressAt": {
+      "$date": "2025-08-14T09:00:00.000Z"
+    },
+    "order": 8,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-13T14:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-14T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36d"
+    },
+    "name": "Kiểm tra bảo mật ứng dụng web",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-18T18:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "order": 9,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-15T10:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-15T10:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36e"
+    },
+    "name": "Triển khai tính năng chat realtime",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-22T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "doneAt": {
+      "$date": "2025-08-17T15:45:00.000Z"
+    },
+    "inProgressAt": {
+      "$date": "2025-08-15T08:00:00.000Z"
+    },
+    "order": 10,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-14T16:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-17T15:45:00.000Z"
+    }
+  }
+]

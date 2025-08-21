@@ -1,0 +1,1570 @@
+[
+  {
+    "_id": {
+      "$oid": "68a1e32cfcbc132e71770f80"
+    },
+    "name": "Payment Feature",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-16T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T14:11:56.382Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-18T15:34:29.525Z"
+    },
+    "__v": 0,
+    "doneAt": {
+      "$date": "2025-08-18T15:34:29.524Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a1e68efcbc132e71770ff1"
+    },
+    "name": "Refactor feature checkout cart",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-18T17:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T14:26:22.530Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T01:31:10.841Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-19T01:31:10.838Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a1f1b6fcbc132e7177120e"
+    },
+    "name": "Cart checkout page",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-18T17:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T15:13:58.482Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T01:31:12.282Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a1f24dfcbc132e71771254"
+    },
+    "name": "Fix main layout customer site",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-16T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T15:16:29.910Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-18T15:34:29.091Z"
+    },
+    "__v": 0,
+    "doneAt": {
+      "$date": "2025-08-18T15:34:29.088Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a29021fcbc132e7177139d"
+    },
+    "name": "UI Product details page",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-17T17:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 0,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-18T02:29:53.077Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T01:31:14.319Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-19T01:31:14.318Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c365"
+    },
+    "name": "Thiết kế giao diện trang chủ website",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-05T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "doneAt": {
+      "$date": "2025-08-04T16:30:00.000Z"
+    },
+    "inProgressAt": {
+      "$date": "2025-08-02T09:00:00.000Z"
+    },
+    "order": 1,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-01T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-04T16:30:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c366"
+    },
+    "name": "Phát triển API đăng nhập người dùng",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-10T18:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "inProgressAt": {
+      "$date": "2025-08-06T10:00:00.000Z"
+    },
+    "order": 2,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-03T14:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T10:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c367"
+    },
+    "name": "Viết tài liệu hướng dẫn sử dụng hệ thống",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-15T17:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      }
+    ],
+    "order": 3,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-05T11:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T11:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c368"
+    },
+    "name": "Test chức năng thanh toán online",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-12T16:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "inProgressAt": {
+      "$date": "2025-08-08T13:00:00.000Z"
+    },
+    "order": 4,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-07T09:30:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T13:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c369"
+    },
+    "name": "Backup dữ liệu hệ thống hàng tuần",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-08T23:59:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "doneAt": {
+      "$date": "2025-08-08T22:15:00.000Z"
+    },
+    "inProgressAt": {
+      "$date": "2025-08-08T20:00:00.000Z"
+    },
+    "order": 5,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T09:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T22:15:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36a"
+    },
+    "name": "Tối ưu hóa performance database",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-20T17:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 6,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-10T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-10T08:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36b"
+    },
+    "name": "Họp review sprint planning Q3",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-14T10:00:00.000Z"
+    },
+    "state": "cancelled",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 7,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-12T15:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-13T16:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36c"
+    },
+    "name": "Cập nhật version framework mới nhất",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-16T17:00:00.000Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "inProgressAt": {
+      "$date": "2025-08-14T09:00:00.000Z"
+    },
+    "order": 8,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-13T14:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-14T09:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36d"
+    },
+    "name": "Kiểm tra bảo mật ứng dụng web",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-18T18:00:00.000Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "order": 9,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-15T10:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-15T10:00:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a34c238c88fc715f56c36e"
+    },
+    "name": "Triển khai tính năng chat realtime",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-22T17:00:00.000Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "doneAt": {
+      "$date": "2025-08-17T15:45:00.000Z"
+    },
+    "inProgressAt": {
+      "$date": "2025-08-15T08:00:00.000Z"
+    },
+    "order": 10,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-14T16:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-17T15:45:00.000Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a15f4bc56f39538"
+    },
+    "name": "Implement user authentication system",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-24T15:55:44.803Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 16,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T20:55:45.429Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-27T03:29:05.481Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-18T13:05:28.269Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-27T03:29:05.481Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a5e7c96bdd4b78"
+    },
+    "name": "Design mobile responsive layout",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-21T08:02:05.347Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "order": 17,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-19T12:04:30.949Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-20T07:06:19.520Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-20T07:06:19.520Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ac3552f3210bc28"
+    },
+    "name": "Optimize database queries performance",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-10T10:39:29.385Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 18,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T08:25:26.150Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T08:25:26.150Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a720c7054fd4b48"
+    },
+    "name": "Create admin dashboard interface",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-17T07:15:19.844Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 19,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-13T10:42:20.739Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-13T10:42:20.739Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68ad6c93dbb4e897"
+    },
+    "name": "Setup CI/CD pipeline deployment",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-15T01:05:59.731Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      }
+    ],
+    "order": 20,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-09T09:31:44.078Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-14T00:48:04.791Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-10T23:32:20.629Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-14T00:48:04.791Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68af475e9f8851ff8"
+    },
+    "name": "Write unit tests for API endpoints",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-15T21:08:10.419Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 21,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-09T11:10:33.840Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-12T08:41:22.031Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-12T08:41:22.031Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a2a4c806e433ba"
+    },
+    "name": "Integrate third-party payment gateway",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-21T13:54:44.717Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 22,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-16T11:27:05.361Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-20T07:12:53.070Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-20T07:12:53.070Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68af0effb05aa25b8"
+    },
+    "name": "Develop real-time notification system",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-10T20:44:30.074Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 23,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-06T19:40:07.080Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T11:11:32.939Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-07T11:11:32.939Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a4a8671872c3c4"
+    },
+    "name": "Update documentation for new features",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-12T18:32:13.893Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 24,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-08T11:24:40.913Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T11:24:40.913Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a97cdfd0cd6e058"
+    },
+    "name": "Fix responsive issues on tablet devices",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-01T11:13:31.166Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 25,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-01T08:06:59.771Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-01T09:40:57.518Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-01T08:29:57.604Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-01T09:40:57.518Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ac6749da8d7d528"
+    },
+    "name": "Implement data encryption security",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-12T10:26:35.355Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 26,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-12T01:00:26.803Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-12T01:00:26.803Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68ad741471a1c82"
+    },
+    "name": "Create user onboarding flow",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-07T04:58:47.339Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 27,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-03T11:36:52.098Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T22:27:07.101Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-04T11:07:59.200Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-08T22:27:07.101Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ae603a23e09b378"
+    },
+    "name": "Setup monitoring and logging system",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-14T23:12:59.049Z"
+    },
+    "state": "cancelled",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "order": 28,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-12T03:58:02.547Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-12T06:46:37.606Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a210712e3c6c228"
+    },
+    "name": "Develop search functionality",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-21T18:53:22.294Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 29,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T08:07:10.491Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-23T22:09:42.583Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-18T12:08:09.638Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-23T22:09:42.583Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a96a2ba55181788"
+    },
+    "name": "Integrate social media login",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-09T08:49:30.457Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 30,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-04T00:22:07.527Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-07T04:10:34.414Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-05T03:03:47.048Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-07T04:10:34.414Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ae1b5e3bf7a78d8"
+    },
+    "name": "Optimize frontend bundle size",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-15T11:46:27.414Z"
+    },
+    "state": "cancelled",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 31,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-15T04:20:24.664Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-15T07:19:44.484Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a4d16cf5d8d0578"
+    },
+    "name": "Create backup and recovery procedures",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-07T14:34:55.567Z"
+    },
+    "state": "cancelled",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 32,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-05T03:08:10.119Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-05T09:14:13.651Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68aadd82e2254fb98"
+    },
+    "name": "Implement role-based access control",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-21T08:16:35.818Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 33,
+    "createdBy": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T06:11:37.118Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-17T06:11:37.118Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a305f79b4082728"
+    },
+    "name": "Design email template system",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-17T02:54:14.758Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "order": 34,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-11T13:20:39.729Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-11T13:20:39.729Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68af5664038383248"
+    },
+    "name": "Setup automated testing framework",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-20T16:28:23.870Z"
+    },
+    "state": "completed",
+    "tagIds": [
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      }
+    ],
+    "order": 35,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-19T15:09:54.847Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-20T05:01:06.602Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-19T20:39:42.302Z"
+    },
+    "doneAt": {
+      "$date": "2025-08-20T05:01:06.602Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68ac181c4c9cff5"
+    },
+    "name": "Develop file upload functionality",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-19T11:45:05.944Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      }
+    ],
+    "order": 36,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-12T13:39:59.998Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T07:30:58.832Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-19T07:30:58.832Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a35c221d3271ed8"
+    },
+    "name": "Create data visualization charts",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-26T01:41:16.269Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 37,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-19T20:22:49.205Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-19T20:22:49.205Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a1534b95dcd893"
+    },
+    "name": "Implement caching mechanism",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-16T22:27:28.827Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f140fcbc132e71771203"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "order": 38,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-12T19:45:34.522Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-12T19:45:34.522Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68a76f944e1d40fc"
+    },
+    "name": "Setup load balancing configuration",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-10T12:48:10.179Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      }
+    ],
+    "order": 39,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-06T22:37:47.027Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-08T06:21:16.548Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-08T06:21:16.548Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a7718fb7852ed48"
+    },
+    "name": "Develop mobile app prototype",
+    "assignedTo": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "deadline": {
+      "$date": "2025-08-16T10:04:40.744Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      }
+    ],
+    "order": 40,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-14T08:42:43.557Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-15T10:43:34.796Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-15T10:43:34.796Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a7b928ea5bfc2f"
+    },
+    "name": "Create API rate limiting",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-16T02:58:20.709Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f14ffcbc132e71771205"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 41,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-16T01:20:48.764Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-16T02:06:46.693Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-16T02:06:46.693Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68aec26b20a59a29"
+    },
+    "name": "Implement websocket communication",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-08T15:13:11.583Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      }
+    ],
+    "order": 42,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-03T03:44:00.824Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-03T03:44:00.824Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68ac223c5c88d92e"
+    },
+    "name": "Setup database migration scripts",
+    "assignedTo": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "deadline": {
+      "$date": "2025-08-08T02:02:57.005Z"
+    },
+    "state": "pending",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a1f12ffcbc132e71771201"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      }
+    ],
+    "order": 43,
+    "createdBy": {
+      "$oid": "68a1c8a10ec18bf84d5bf029"
+    },
+    "createdAt": {
+      "$date": "2025-08-06T18:46:34.833Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T18:46:34.833Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68aa22106c5c763f8"
+    },
+    "name": "Develop content management system",
+    "assignedTo": {
+      "$oid": "68a1f07afcbc132e717711f2"
+    },
+    "deadline": {
+      "$date": "2025-08-07T23:11:09.313Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      },
+      {
+        "$oid": "68a14cc0a7344083b238a008"
+      },
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      }
+    ],
+    "order": 44,
+    "createdBy": {
+      "$oid": "68a1f071fcbc132e717711f0"
+    },
+    "createdAt": {
+      "$date": "2025-08-01T19:16:10.776Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-06T01:32:33.947Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-06T01:32:33.947Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68a68d41bc837d78"
+    },
+    "name": "Create performance monitoring dashboard",
+    "assignedTo": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "deadline": {
+      "$date": "2025-08-17T18:25:17.737Z"
+    },
+    "state": "in-progress",
+    "tagIds": [
+      {
+        "$oid": "68a14cc5a7344083b238a00a"
+      },
+      {
+        "$oid": "68a14cd1a7344083b238a00c"
+      },
+      {
+        "$oid": "68a14cd7a7344083b238a00e"
+      }
+    ],
+    "order": 45,
+    "createdBy": {
+      "$oid": "68a1f081fcbc132e717711f4"
+    },
+    "createdAt": {
+      "$date": "2025-08-17T12:58:00.129Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-17T18:13:04.143Z"
+    },
+    "__v": 0,
+    "inProgressAt": {
+      "$date": "2025-08-17T18:13:04.143Z"
+    }
+  }
+]
