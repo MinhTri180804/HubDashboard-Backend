@@ -1,4 +1,5 @@
 import State from '../models/stateModel.js';
+import Todo from '../models/todoModel.js';
 
 // Get all states
 const getStates = async (req, res) => {
@@ -12,12 +13,13 @@ const getStates = async (req, res) => {
 
 // Create a new state
 const createState = async (req, res) => {
-  const { name, order } = req.body;
+  const { name, order, isDefault = false } = req.body;
 
   try {
     const state = new State({
       name,
       order: order || 0,
+      isDefault,
     });
 
     const newState = await state.save();
@@ -69,10 +71,10 @@ const deleteState = async (req, res) => {
       return res.status(400).json({ message: 'Cannot delete the last state' });
     }
 
-    // TODO: Handle todos that are using this state
-    // For now, we'll just prevent deletion if there are todos using this state
-    // In a real app, you might want to reassign these todos to a different state
+    // First, delete all todos associated with this state
+    await Todo.deleteMany({ state: id });
 
+    // Then delete the state
     await State.findByIdAndDelete(id);
     res.json({ message: 'State removed' });
   } catch (error) {

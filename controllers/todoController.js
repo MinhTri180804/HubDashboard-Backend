@@ -1,4 +1,5 @@
 import Todo from '../models/todoModel.js';
+import State from '../models/stateModel.js';
 import SubTodo from '../models/subTodoModel.js';
 
 const createTodo = async (req, res) => {
@@ -147,19 +148,28 @@ const updateTodoStatus = async (req, res) => {
       return res.status(404).json({ message: 'Todo not found' });
     }
 
+    // Get the state document to check the state name
+    const stateDoc = await State.findById(state);
+    if (!stateDoc) {
+      return res.status(404).json({ message: 'State not found' });
+    }
+
+    const oldStateId = todo.state;
     todo.state = state;
 
     // Update timestamps based on state changes
-    if (state === 'completed' && !todo.doneAt) {
+    if (stateDoc.name === 'completed' && !todo.doneAt) {
       todo.doneAt = new Date();
-    } else if (state !== 'completed' && todo.doneAt) {
+      // Clear inProgressAt when marked as completed
+      todo.inProgressAt = undefined;
+    } else if (stateDoc.name !== 'completed' && todo.doneAt) {
       todo.doneAt = undefined;
     }
 
     // Update inProgressAt when todo is marked as in-progress
-    if (state === 'in-progress' && !todo.inProgressAt) {
+    if (stateDoc.name === 'in progress' && !todo.inProgressAt) {
       todo.inProgressAt = new Date();
-    } else if (state !== 'in-progress' && todo.inProgressAt) {
+    } else if (stateDoc.name !== 'in progress' && todo.inProgressAt) {
       todo.inProgressAt = undefined;
     }
 
@@ -169,6 +179,7 @@ const updateTodoStatus = async (req, res) => {
       .populate('assignedTo', 'fullName avatar')
       .populate('createdBy', 'fullName avatar')
       .populate('tagIds')
+      .populate('state')
       .populate({
         path: 'subTodos',
         options: { sort: { order: 1 } },

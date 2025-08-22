@@ -41,7 +41,7 @@ const getTodoAnalytics = async (req, res) => {
 
     // Get all todos that were active during the date range
     // We need to get all todos and filter them in memory due to $numberLong format
-    const todos = await Todo.find({});
+    const todos = await Todo.find({}).populate('state');
 
     // Initialize result object with the metrics we want to track
     const result = datePeriods.reduce((acc, period) => {
@@ -144,35 +144,23 @@ const getTodoSummary = async (req, res) => {
     const startDate = moment('2025-08-01').startOf('day').toDate();
     const endDate = moment().endOf('day').toDate();
 
-    // Get all todos created within the date range
+    // Get all todos created within the date range with state populated
     const todos = await Todo.find({
       createdAt: { $gte: startDate, $lte: endDate },
-    });
+    }).populate('state');
 
-    console.log('todos: ', todos);
-    // Calculate statistics
-    const created = todos.filter((todo) =>
-      moment(todo.createdAt).isBetween(startDate, endDate, null, '[]')
-    );
-
-    // For in-progress and completed, we need to check if the state change happened within the date range
-    const inProgress = todos.filter(
-      (todo) => todo.state === 'in-progress' && todo.inProgressAt
-    );
-
-    const completed = todos.filter(
-      (todo) => todo.state === 'completed' && todo.doneAt
-    );
-
-    // Not completed = created but not in-progress or completed
-    const notCompleted = todos.filter(
-      (todo) =>
-        todo.state === 'not-started' ||
-        (todo.state !== 'in-progress' && todo.state !== 'completed')
-    );
-
-    // Total unique todos in the date range
+    // Total number of todos created in the period
     const total = todos.length;
+
+    // Filter todos by their state
+    const pending = todos.filter((todo) => todo.state?.name === 'pending');
+    const inProgress = todos.filter(
+      (todo) => todo.state?.name === 'in progress'
+    );
+    const completed = todos.filter((todo) => todo.state?.name === 'completed');
+
+    // Not completed = total - completed
+    const notCompleted = total - completed.length;
 
     res.status(200).json({
       period: {
@@ -180,11 +168,11 @@ const getTodoSummary = async (req, res) => {
         endDate: moment(endDate).valueOf(),
       },
       statistics: {
-        total,
-        created: created.length,
+        created: total,
+        pending: pending.length,
         inProgress: inProgress.length,
         completed: completed.length,
-        notCompleted: notCompleted.length,
+        notCompleted,
       },
     });
   } catch (error) {
@@ -200,16 +188,21 @@ const getTodoPerformance = async (req, res) => {
   try {
     const startDate = moment('2025-08-01').startOf('day').toDate();
     const endDate = moment().endOf('day').toDate();
-    const now = moment();
 
-    // Lấy tất cả các task đã hoàn thành
+    // Get all completed todos with state populated
     const todos = await Todo.find({
-      state: 'completed',
-      doneAt: { $exists: true, $ne: null },
-      deadline: { $exists: true, $ne: null },
+      'doneAt': { $exists: true, $ne: null },
+      'deadline': { $exists: true, $ne: null }
+    }).populate({
+      path: 'state',
+      match: { name: 'completed' },
+      select: 'name'
     });
 
-    // Hàm hỗ trợ chuyển đổi định dạng ngày
+    // Filter out todos that don't have the 'completed' state
+    const completedTodos = todos.filter(todo => todo.state);
+
+    // Helper function to convert date objects to moment
     const getMoment = (dateObj) => {
       if (!dateObj) return null;
       if (dateObj.$numberLong) {
@@ -218,42 +211,46 @@ const getTodoPerformance = async (req, res) => {
       return moment(dateObj);
     };
 
-    // Khởi tạo bộ đếm
-    let onTime = 0; // Đúng hạn
-    let late = 0; // Trễ hạn
-    let early = 0; // Sớm hơn hạn
-    let total = 0; // Tổng số task đã hoàn thành
+    // Initialize counters
+    const stats = {
+      onTime: { count: 0, name: 'Đúng deadline' },
+      early: { count: 0, name: 'Sớm deadline' },
+      late: { count: 0, name: 'Trễ deadline' }
+    };
 
-    // Xử lý từng task
-    todos.forEach((todo) => {
+    // Process each completed todo
+    completedTodos.forEach((todo) => {
       const deadline = getMoment(todo.deadline);
       const doneAt = getMoment(todo.doneAt);
 
-      if (!deadline || !doneAt) return; // Bỏ qua nếu thiếu thông tin
+      if (!deadline || !doneAt) return;
 
-      total++;
-
-      if (doneAt.isSameOrBefore(deadline, 'minute')) {
-        // Kiểm tra nếu hoàn thành sớm hơn 1 ngày
-        if (doneAt.isBefore(deadline.subtract(1, 'day'))) {
-          early++;
-        } else {
-          onTime++;
-        }
+      if (doneAt.isAfter(deadline, 'minute')) {
+        stats.late.count++;
+      } else if (doneAt.isBefore(deadline.subtract(1, 'day'))) {
+        stats.early.count++;
       } else {
-        late++;
+        stats.onTime.count++;
       }
     });
 
-    // Tính tổng số task đã xử lý
-    const totalProcessed = onTime + late + early;
+    const totalProcessed = completedTodos.length;
 
-    // Tính phần trăm
-    const calculatePercentage = (count) => {
-      return totalProcessed > 0
+    // Calculate percentages and prepare response
+    const result = Object.entries(stats).reduce((acc, [key, { count, name }]) => {
+      const percentage = totalProcessed > 0 
         ? ((count / totalProcessed) * 100).toFixed(2)
         : '0.00';
-    };
+      
+      acc[key] = {
+        name,
+        data: {
+          count,
+          percentage
+        }
+      };
+      return acc;
+    }, {});
 
     res.status(200).json({
       period: {
@@ -261,29 +258,7 @@ const getTodoPerformance = async (req, res) => {
         endDate: endDate.getTime(),
       },
       totalCompleted: totalProcessed,
-      statistics: {
-        onTime: {
-          name: 'Đúng deadline',
-          data: {
-            count: onTime,
-            percentage: calculatePercentage(onTime),
-          },
-        },
-        early: {
-          name: 'Sớm deadline',
-          data: {
-            count: early,
-            percentage: calculatePercentage(early),
-          },
-        },
-        late: {
-          name: 'Trễ deadline',
-          data: {
-            count: late,
-            percentage: calculatePercentage(late),
-          },
-        },
-      },
+      statistics: result
     });
   } catch (error) {
     console.error('Performance analytics error:', error);

@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "68a67bfe1f7ed8a9b2b4e575"
+  },
+  "name": "pending",
+  "order": 0,
+  "createdAt": {
+    "$date": "2025-08-21T01:53:02.377Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-21T07:09:28.181Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a67c881f7ed8a9b2b4e577"
+  },
+  "name": "in progress",
+  "order": 1,
+  "createdAt": {
+    "$date": "2025-08-21T01:55:20.456Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-21T01:55:20.456Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a67cb21f7ed8a9b2b4e579"
+  },
+  "name": "completed",
+  "order": 2,
+  "createdAt": {
+    "$date": "2025-08-21T01:56:02.494Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-21T07:10:21.549Z"
+  },
+  "__v": 0
+}]
